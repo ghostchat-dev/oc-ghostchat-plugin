@@ -1,0 +1,31 @@
+{
+    "name": "ghostchat/livechat-plugin",
+    "type": "october-plugin",
+    "description": "Adds GhostChat live chat to your October CMS site: a lightweight, privacy-first chat widget. Paste your Site ID and save.",
+    "keywords": [
+        "october",
+        "octobercms",
+        "plugin",
+        "live chat",
+        "chat",
+        "chat widget",
+        "customer support",
+        "privacy"
+    ],
+    "homepage": "https://ghostchat.dev",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "GhostChat",
+            "homepage": "https://ghostchat.dev"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ghostchat-dev/oc-ghostchat-plugin/issues",
+        "source": "https://github.com/ghostchat-dev/oc-ghostchat-plugin"
+    },
+    "require": {
+        "php": ">=8.2",
+        "october/rain": ">=4.0"
+    }
+}

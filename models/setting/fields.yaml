@@ -1,0 +1,28 @@
+# ===================================
+#  Field Definitions
+# ===================================
+
+fields:
+
+    _intro:
+        type: hint
+        mode: tip
+        commentHtml: true
+        comment: >-
+            New to GhostChat? Create your account and add your website, then copy its Site ID and paste it below.
+            <a href="https://app.ghostchat.dev/signup?utm_source=october-plugin&amp;utm_medium=admin&amp;utm_campaign=settings" target="_blank" rel="noopener noreferrer">Create your account</a>
+            · <a href="https://app.ghostchat.dev/login?utm_source=october-plugin&amp;utm_medium=admin&amp;utm_campaign=settings" target="_blank" rel="noopener noreferrer">Log&nbsp;in</a>
+
+    ghostchat_site_id:
+        label: Site ID
+        type: text
+        placeholder: Paste your Site ID
+        commentHtml: true
+        commentAbove: >-
+            In the GhostChat dashboard, open <strong>Sites</strong>, choose your site and copy its <strong>Site ID</strong>.
+            The whole installation code works too. The chat shows on every site in this October CMS install.
+        comment: >-
+            Visitors’ browsers load the chat from api.ghostchat.dev.
+            <a href="https://ghostchat.dev/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+        attributes:
+            maxlength: 2000
